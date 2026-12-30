@@ -12,7 +12,7 @@ Lecture practice scripts and Problem Set 2 solutions covering `while` and `for` 
 
 ## How to Run
 ```bash
-python problem_set02/camel.py
+python3 problem_set02/camel.py
 ```
 
 ## Example Output
