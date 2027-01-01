@@ -1,6 +1,3 @@
-import math
-
-
 def main():
     while True:
         num1 = float(input("whats the 1st number?: "))
@@ -29,3 +26,7 @@ def math_calculator(num1,num2):
         return num1 ** num2
     else:
         return " Try an available operations from the list " 
+
+
+if __name__=="__main__":
+   main()
